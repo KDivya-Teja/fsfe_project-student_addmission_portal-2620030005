@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Northbridge University Admission Portal
 
-# Run and deploy your AI Studio app
+A React, TypeScript and Vite college project with program information, a multi-step admission form, draft saving, an applicant dashboard and a printable application summary.
 
-This contains everything you need to run your app locally.
+This is a frontend demonstration. Application details are stored only in the current browser using localStorage; they are not sent to a university or server. No Gemini API key is required.
 
-View your app in AI Studio: https://ai.studio/apps/c75ddb31-c7c9-4ee8-824f-882dc0845a26
+## Run locally
 
-## Run Locally
+Use Node.js 24 or newer.
 
-**Prerequisites:**  Node.js
+```sh
+npm ci
+npm run dev
+```
 
+## Verify
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```sh
+npm run lint
+npx tsx --test src/utils/validation.test.ts
+npm run build
+```
+
+## Website deployment
+
+GitHub Actions builds and publishes the site to GitHub Pages after each push to main. The workflow sets the Vite base path for this repository.
+
+Website: https://kdivya-teja.github.io/fsfe_project-student_addmission_portal-2620030005/

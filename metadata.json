@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge University Admissions",
+  "description": "Official undergraduate engineering admissions website and applicant portal demonstration for Northbridge University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
